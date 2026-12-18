@@ -157,6 +157,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [recursive-research](https://github.com/Anjos2/recursive-research) - Recursive research up to PhD level across any domain (science, tech, business, arts, humanities) with source tiering, WDM + Munger inversion for autonomous decisions, and disk checkpointing to survive context compaction. *By [@Anjos2](https://github.com/Anjos2)*
 - [root-cause-tracing](https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing) - Use when errors occur deep in execution and you need to trace back to find the original trigger.
+- [tianji-ziwei](https://github.com/xuejinwei97/tianji-ziwei-skill) - Deterministic Ziwei Doushu 3-layer chart (natal × decade × annual) and Yangzhai 64-hexagram lookup with lunar-year alignment, China 1986–1991 DST warnings, CLI, and zero-dependency STDIO MCP server. *By [@xuejinwei97](https://github.com/xuejinwei97)*
 
 ### Business & Marketing
 
